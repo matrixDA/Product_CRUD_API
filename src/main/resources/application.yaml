@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: FirstSpringBoot
+  datasource:
+    url: jdbc:mysql://localhost:3306/mystore?createDatabaseIfNotExist=true
+    username: root
+    password: Adhikari12
+  jpa:
+    show-sql: true
