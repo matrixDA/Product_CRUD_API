@@ -33,9 +33,9 @@ public class FirstSpringBootApplication {
 //        category.addProduct(product);
 //        CategoryRepository.save(category);
 
-        var categoryService = context.getBean(CategoryService.class);
-       // categoryService.createCategoryWithProducts();
-        categoryService.deleteCategory();
+       // var categoryService = context.getBean(CategoryService.class);
+      //  categoryService.createCategoryWithProducts();
+        //categoryService.deleteCategory();
 
 //        var product2 = Product.builder()
 //                .name("Headphones")

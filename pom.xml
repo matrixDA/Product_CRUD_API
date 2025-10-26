@@ -70,6 +70,16 @@
             <groupId>org.flywaydb</groupId>
             <artifactId>flyway-mysql</artifactId>
         </dependency>
+        <dependency>
+            <groupId>org.mapstruct</groupId>
+            <artifactId>mapstruct</artifactId>
+            <version>1.6.2</version>
+        </dependency>
+        <dependency>
+            <groupId>org.mapstruct</groupId>
+            <artifactId>mapstruct-processor</artifactId>
+            <version>1.6.3</version>
+        </dependency>
     </dependencies>
 
     <build>
@@ -79,7 +89,7 @@
                 <artifactId>flyway-maven-plugin</artifactId>
                 <version>11.7.2</version>
                 <configuration>
-                    <url>jdbc:mysql://localhost:3306/mystore?createDatabaseIfNotExist=true</url>
+                    <url>jdbc:mysql://localhost:3306/mystore2?createDatabaseIfNotExist=true</url>
                     <user>root</user>
                     <password>Adhikari12</password>
                     <cleanDisabled>false</cleanDisabled>

@@ -22,21 +22,38 @@ public class CategoryService {
 //
 //        var product = Product.builder()
 //                .name("Camera")
+//                .description("A high-resolution digital camera")
 //                .price(199.99)
 //                .build();
 //
 //        category.addProduct(product);
 //        categoryRepository.save(category);
+//
 
         var product = Product.builder()
-                .name("Headphones")
+                .name("Legos")
+                .description("Building blocks for kids")
                 .price(125.87)
                 .build();
 
-        var category = categoryRepository.findById(1L).orElseThrow();
+        var category = categoryRepository.findById(4L).orElseThrow();
 
         category.addProduct(product);
         categoryRepository.save(category);
+
+
+//        var category = Category.builder()
+//                .name("Toys")
+//                .build();
+//
+//        var product = Product.builder()
+//                .name("Hot Wheels")
+//                .description("Miniature toy cars")
+//                .price(10.89)
+//                .build();
+//
+//        category.addProduct(product);
+//        categoryRepository.save(category);
    }
 
     @Transactional
